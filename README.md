@@ -4,7 +4,7 @@
 This is my personal website. It is one of my first web development projects. I made this website to introduce myself, share my interests and create my own little space on the internet.
 
 ## My demo link
-
+ https://bhoomikaa-sh.github.io/Personal-site/
 
 ## Tech stack
 
@@ -60,5 +60,4 @@ This is my first-ever personal website, and I made it using only HTML and CSS in
 
 ## How to run the project locally
 
-
-**Thank you for visiting my website! ♡**
+ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/
