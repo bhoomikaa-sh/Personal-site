@@ -59,5 +59,4 @@ This is my first-ever personal website, and I made it using only HTML and CSS in
  I used AI a little to help me with CSS and understand some things that I was confused about.
 
 ## How to run the project locally
-
- https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/ https://bhoomikaa-sh.github.io/Personal-site/
+https://github.com/bhoomikaa-sh/Personal-site
